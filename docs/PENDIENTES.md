@@ -57,8 +57,8 @@ contra los 500 mA de un USB 2.0, y la bobina del relé son 75 mA—. No llegó a
 aviso previo. **La lección que sobrevive al proyecto: a este ESP32, con tira y relé colgando, se lo
 alimenta con un cargador de 2 A, no con el USB de la notebook.**
 
-> **Dónde vive el proyecto desde el 2026-09-21:**
-> `C:\Users\salam\Downloads\claude\MGS-Inventos\pileta-inteligente` (antes `claude\ESP32-proyecto`).
+> **Dónde vive el proyecto desde el 2026-11-28:**
+> `P:\proyectos\MGS-Inventos\pileta-inteligente`, en el Dev Drive (antes `Downloads\claude\MGS-Inventos\pileta-inteligente`, y hasta el 2026-09-21 `claude\ESP32-proyecto`).
 > Al lado está `MGS-Inventos\tira-led`, que usa el segundo ESP32 y parte de la misma tira. Son dos
 > repositorios distintos; `MGS-Inventos\` es una carpeta del disco, sin git.
 >
