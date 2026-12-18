@@ -12,6 +12,12 @@
 
 ---
 
+## ⚠️ Primero al abrir la próxima sesión (anotado el 2026-12-18 desde la sesión del cerebro)
+
+> Pedido de Mariano: «Todo lo que es de cada proyecto ponelo en su lista de pendientes para que sea lo primero que haga cuando se abra de vuelta una sesión en ese proyecto» (Mariano, 2026-12-18).
+
+- [ ] **Estándar 2.x: aplicarlo con `/calidad:ordenar`** (P-30 y P-29). Qué: dejar el manifiesto y los cuatro archivos mecánicos del estándar (los que falten). Por qué: el proyecto no tiene manifiesto y queda fuera de la red de archivos; aunque el hardware está desmontado desde el 2026-09-21, el código sigue en el repo. Cómo: `/calidad:ordenar` en esta sesión, adaptado al stack (ESP32), sin `-Aplicar` a ciegas. Fuente: P-29 y P-30 en `P:/proyectos/claude-optimo/docs/PENDIENTES.md`.
+
 ## 🏁 Estado: proyecto TERMINADO y desmontado el 2026-09-21
 
 **Mariano desmontó la pileta y dio el proyecto por cerrado.** No es una pausa: el aparato ya no
