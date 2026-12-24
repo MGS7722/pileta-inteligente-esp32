@@ -2,7 +2,7 @@
 
 Cada componente marcado con el sistema donde se usa, para saber qué queda libre.
 
-- **TIRA** = **está en uso en el otro proyecto**, [`../../tira-led`](../../tira-led) (la
+- **TIRA** = **está en uso en el otro proyecto**, [`../../mgs-control-center`](../../mgs-control-center) (la
   retroiluminación del monitor). Es lo único ocupado.
 - **—** = libre y disponible. Desde el desmontaje del 2026-09-21 es casi todo.
 - Los sistemas de la pileta —**S1** calentador · **S2** luces disco · **S3** cobertor— ya no
@@ -28,7 +28,7 @@ Cada componente marcado con el sistema donde se usa, para saber qué queda libre
 > 21, ya cortado y con sus cables soldados) · y la fuente de laboratorio.
 >
 > **Lo único NO disponible:** el otro ESP32 y los 48 píxeles pegados al monitor, que siguen
-> funcionando en [`../../tira-led`](../../tira-led).
+> funcionando en [`../../mgs-control-center`](../../mgs-control-center).
 
 ## Componentes que ya tenemos
 

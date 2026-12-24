@@ -82,7 +82,7 @@ Todos los sistemas se controlan desde un chat de Telegram (bot @ControlESP32Pile
 > salvo lo que sigue montado en el monitor.
 >
 > ⚠️ **El inventario es uno solo y está compartido con el otro proyecto de hardware**
-> ([`../tira-led`](../tira-led), la retroiluminación del monitor): de esta misma lista salieron el
+> ([`../mgs-control-center`](../mgs-control-center), la retroiluminación del monitor): de esta misma lista salieron el
 > segundo ESP32 y 48 píxeles del rollo, **que sí siguen ocupados**. La cuenta al día, componente
 > por componente, está en
 > [`PiletaInteligente/COMPONENTES.md`](PiletaInteligente/COMPONENTES.md) (2026-09-21).

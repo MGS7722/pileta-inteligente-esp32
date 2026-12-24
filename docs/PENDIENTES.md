@@ -65,7 +65,7 @@ alimenta con un cargador de 2 A, no con el USB de la notebook.**
 
 > **Dónde vive el proyecto desde el 2026-11-28:**
 > `P:\proyectos\MGS-Inventos\pileta-inteligente`, en el Dev Drive (antes `Downloads\claude\MGS-Inventos\pileta-inteligente`, y hasta el 2026-09-21 `claude\ESP32-proyecto`).
-> Al lado está `MGS-Inventos\tira-led`, que usa el segundo ESP32 y parte de la misma tira. Son dos
+> Al lado está `MGS-Inventos\mgs-control-center`, que usa el segundo ESP32 y parte de la misma tira. Son dos
 > repositorios distintos; `MGS-Inventos\` es una carpeta del disco, sin git.
 >
 > **El inventario de hardware es UNO SOLO para los dos proyectos** (anotado el 2026-09-21): no se
